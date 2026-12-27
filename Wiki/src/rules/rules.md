@@ -157,7 +157,7 @@ These rules only apply during a round. A round ends only when the round summary 
 
 **Note:** "Chad Mode" games are exempt from these rules. Roleplay rules do not apply to ghosts/spectators/observers while they are ghosts/spectators/observers. Dead chat is considered to be an in-game out of character chat channel.
 
-## 1. Roleplay a Nrmal Person
+## 1. Roleplay a Normal Person
 
 -   Do not use texting/messaging acronyms (ex: "lol", "wtf", "brb", "lmao", "thx", "sgtm") or emoticons (ex: ":)", "xD") in-character.
 -   Do not mention out-of-character (OOC) concepts like game admins or developers in character.

@@ -1,6 +1,6 @@
 # Nomads
 
-```adminish tip
+```admonish tip
 If this is your first time playing, you should probably check the [starter guide](./../guides/starter_guide.md) as well.
 ```
 
@@ -16,35 +16,32 @@ What will each civilization desire? Military power? World domination? Scholars w
 
 ## Becoming Civilized
 
-Perhaps you have noticed that your ability to craft things is a bit limited in comparison to other people, and you would like to make more. ~~Only members of a faction can research new technologies and accumulate research points.~~ (Not implemented yet in Civ14).
-
-Perhaps you are finding surviving alone difficult. Perhaps you enjoy the company and roleplay opportunity that comes with engaging with other players. If those apply to you, then you should consider joining or starting a faction.
+Perhaps you have noticed that your ability to craft things is a bit limited in comparison to other people, and you would like to make more, or that surviving alone in the wilderness is difficult. Joining or founding a faction gives you shared protection, coordinated labor, and access to faction progression.
 
 The benefits of joining or assembling a faction:
 
--   ~~Gain access to that factions research levels, which equates to more things you can craft~~ (Not implemented yet in Civ14).
+-   **Faction organization & progression:** Civ14 includes a faction and research framework alongside era progression so groups can advance together.
 
--   More opportunity to roleplay in a manner you want to. From becoming a towns blacksmith, simple farmer, village idiot, to village chieftain, diplomat, emperor, or anything you want to try and make happen.
+-   **Roleplay & specialization:** Become a town's blacksmith, farmer, brewer, medic, village chieftain, diplomat, or emperor.
 
--   Depending on the faction, you might have access to shared resources and facilities.
+-   **Shared resources & facilities:** Pool kilns, bloomeries, blast furnaces, anvils, farms, and storehouses.
 
--   Safety in numbers. Raiders will think twice before attacking a city, whereas a loner is an easy target for burglars, thieves, pillagers, and robbers.
+-   **Safety in numbers:** Raiders will think twice before attacking a fortified settlement, whereas a loner is an easy target for bandits and predators.
 
 ### Factions
 
-Factions are basically "teams". Everyone in the same faction shares the same research points, and everyone in the faction contributes to everyone else when they perform research.
+Factions are player-organized teams with shared faction icons and goals. A small, tight-knit group of contributors who split tasks (mining, metallurgy, farming, brewing, and defense) will outpace a larger disorganized group.
 
-But that also means that lazy people can take advantage of your technology and resources and not contribute a thing...
+## Research & Era Progression
 
-A small tight-knit group of workers that contribute is often better off than a large group of slackers that just consume.
+Recipes in Civ14 are gated by **Age** (`agemin` / `agemax`—for example, Stone Kilns and Stone Anvils are available from Age 0, Bloomeries unlock at Age 1, and Iron Anvils, Blast Furnaces, and Potbelly Stoves unlock at Age 2). Depending on server configuration, ages progress via **Auto-Research** over time or through faction research systems.
 
-Pick your members wisely\! Or cunningly use them to your advantage...
+## Recent Nomads Systems
 
-Work smart, not hard!
-
-## Research
-
-Not implemented yet in Civ14. The only mode of scientific progression at the moment is the "Auto-Research" mode, where the research levels and ages progress automatically after a certain time.
+-   **Industry:** Dig **sand** to smelt **glass** in a Stone Kiln, smelt **sponge iron** in a Bloomery, and produce **pig iron → steel sheets** with a Blast Furnace and Iron Anvil (see [Guide to Metallurgy](./../guides/guide_to_metallurgy.md)).
+-   **Agriculture & Brewing:** Grow **barley** alongside wheat and herbs, culture **yeast** in a glass Fermentation Starter Jar, brew **beer and ale** in wooden Brewing Barrels, and compost food scraps into fertilizer (see [Guide to Farming](./../guides/guide_to_farming.md)).
+-   **Wildlife & Livestock:** Maps populate both predator dens (bears, wolves, sabertooths) and livestock/prey spawners (cows, goats, rabbits, chickens, deer, pigs).
+-   **Gathering & Composting Reliability:** Depleted trees and flint boulders properly stop yielding resources once exhausted, and compost bins safely reject invalid items and preserve output if your hands are full.
 
 ## Environments
 
@@ -56,7 +53,7 @@ There are seasons of the year, effects of which are different in every biome. So
 
 On large maps with multiple biomes each biome has its own list of plants that could be grown there. Many plants also grow only in certain seasons. See the **[Guide to Farming](./../guides/guide_to_farming.md)**.
 
-To determine the biome you are in, read the descriptions below and look at your surroundings. Looking at the map of **[Pangea](https://civ13.github.io/civ13-wiki/assets/images/map_pangea.png)** that has almost every biome may also help. From top to bottom: Tundra, Taiga (roughly the southern half of the snowed area, before the northern mountains), Temperate, Semi-Arid, Desert, Savanna, Jungle. The only biome missing is Sea.
+To determine the biome you are in, read the descriptions below and look at your surroundings. Multi-biome worlds transition across climate bands—from Tundra and Taiga in the frozen north, through Temperate and Semi-Arid, down to Desert, Savanna, and Jungle (plus Sea).
 
 ### Biomes and seasons
 
@@ -124,4 +121,4 @@ Seasons:
 
 ## Nomads maps
 
-Civ14 currently generates a random when a round starts. You will have to discover the map yourself!
+Civ14 currently generates a random map when a round starts. You will have to explore and discover the terrain yourself!

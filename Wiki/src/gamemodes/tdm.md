@@ -34,7 +34,8 @@ Below is a list of the current maps, and a brief description:
 
 ### WW2
 
--   **Opushka:** A small KotH map. Germans and Soviets fight for the control of a ruined house in the centre of the map.
+-   **Opushka:** A small KotH map. Germans and Soviets fight for control of a ruined house in the centre of the map.
+-   **Camp (WW2):** A WW2-era variant of the Camp battlefield (`camp_ww2.yml`).
 
 ### Cold War
 
@@ -42,4 +43,17 @@ Below is a list of the current maps, and a brief description:
 
 ### Modern
 
--   **Valley:** Work in Progress! A medium-sized, tactical point-based map set in the fictional universe of the Blugoslavian-Redmenian conflict, Blugoslavian forces fighting Greenistani insurgents while the UN watches. Has its own article, [Valley](valley.md).
+-   **Valley:** A medium-sized, tactical point-based map set in the fictional universe of the Blugoslavian–Redmenian conflict, with Blugoslavian forces fighting Greenistani insurgents while the UN watches. Has its own article: [Valley](valley.md).
+
+### Roleplay TDM (RP-TDM)
+
+-   **Gulag14:** A Soviet labor camp scenario pitting Soviet guards against German, Ukrainian, and Polish prisoners, complete with Roubles currency and a camp commissary. See the dedicated [Gulag14](gulag.md) guide.
+
+## Tactical Systems in TDM
+
+Modern and historical TDM rounds feature dedicated military mechanics—see the [Guide to Combat](../guides/guide_to_combat.md) for full details:
+
+-   **Faction Radios:** Coordinate over dedicated encrypted channels (`Soviet`, `US`, `Insurgents`, `Blugoslavia`, `United Nations`).
+-   **Portable Mortars:** Deploy mortars and coordinate fire support using compass/GPS coordinates and HE mortar shells.
+-   **Looking in the Distance:** Use the LookZoom mechanic to scout ahead of your squad before advancing.
+-   **Refactored Firearms:** Pistols, SMGs, bolt-action rifles, assault rifles, and machine guns tuned with updated fire rates (RPS) and recoil.
