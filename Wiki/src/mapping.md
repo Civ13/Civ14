@@ -63,8 +63,8 @@ Mapping is trial and error! Save often, test frequently, and check the Civ14 Git
 
 Shape the **River** map to fit its WW2 KotH theme:
 
--   **Central Objective**: Place a capturable marker in the map’s center using `MarkerKOTHOpushka`. This is from the Opushka map, but it will work just fine and is already preconfigured for the German and Soviet factions, and to have a radius of 5. You can have a look at it in `Resources/Prototypes/Civ14/Entities/Markers/capturable_areas.yml.
--   **River**: Add a winding river (`FloorWaterDeep`) splitting the map, with the bridge as the only crossing point. Use shallow water tiles (`FloorWaterShallow`) for fording. Note that water is an object, not a tile! You will need to make sure you do not accidentally double the ammount of water entities in a tile.
+-   **Central Objective**: Place a capturable marker in the map’s center using `MarkerKOTHOpushka`. This is from the Opushka map, but it will work just fine and is already preconfigured for the German and Soviet factions, and to have a radius of 5. You can have a look at it in `Resources/Prototypes/Civ14/Entities/Markers/capturable_areas.yml`.
+-   **River**: Add a winding river (`FloorWaterDeep`) splitting the map, with the bridge as the only crossing point. Use shallow water tiles (`FloorWaterShallow`) for fording. Note that water is an object, not a tile! You will need to make sure you do not accidentally double the amount of water entities in a tile.
 -   **Terrain Features**: Scatter trees (`TreeTemperate`, for example), Rocks (`WallRock`) and bushes (found under decals) to give the map some cover and flavour.
 
 ### Step 4: Add Key Elements
@@ -75,7 +75,7 @@ Include essential entities for gameplay:
     -   Germans: Place 10 or so `SpawnPointGerman` in the left side of the map near the wall.
     -   Soviets: Place 10 or so `SpawnPointSoviet` in the right side of the map.
 -   **Observer Spawn**: Add a single `SpawnPointObserver` in a neutral corner (e.g., map edge) or in the middle of the map for spectators.
--   **Grace Walls**: Place temporary `GraceWall` entities around each faction’s base to prevent early rushes. Add `GraceWallGerman` around the Soviet base and `GraceWallSoviet` around the Soviet base. Also add `GraceWall` on the inside of the previous grace walls. Press `Toggle BB` on the sandbox menu to see its boundaries and make sure there are no holes.
+-   **Grace Walls**: Place temporary `GraceWall` entities around each faction’s base to prevent early rushes. Add `GraceWallGerman` around the German base and `GraceWallSoviet` around the Soviet base. Also add `GraceWall` on the inside of the previous grace walls. Press `Toggle BB` on the sandbox menu to see its boundaries and make sure there are no holes.
 
 ### Step 5: Save the Map
 

@@ -19,16 +19,26 @@ before = ["admonish","emojicodes"] # templates can include these so we run this 
 
 [output.html]
 additional-js = ['scripts/nav-additions.js']
-additional-css = ['theme/compiled/ss14.css']
+additional-css = ['scss/mdbook-admonish.css', 'theme/civ14.css']
 default-theme = "navy"
 preferred-dark-theme = "navy"
 
-git-repository-url = "https://github.com/civ13/civ14"
-edit-url-template = "https://github.com/civ13/civ14/blob/master/Wiki/{path}"
+git-repository-url = "https://github.com/Civ13/Civ14"
+edit-url-template = "https://github.com/Civ13/Civ14/edit/master/Wiki/{path}"
 
 mathjax-support = true
 smart-punctuation = true
 no-section-label = true
+
+[output.html.search]
+enable = true
+limit-results = 20
+use-boolean-and = true
+boost-title = 3
+boost-hierarchy = 2
+boost-paragraph = 1
+expand = true
+heading-split-level = 2
 
 [output.html.print]
 enable = false

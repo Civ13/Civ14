@@ -3,6 +3,11 @@ name: Build & Deploy mdBook Site
 on:
   push:
     branches: [master]
+  pull_request:
+    branches: [master]
+    paths:
+      - 'Wiki/**'
+      - '.github/workflows/wiki.yml'
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 

@@ -25,8 +25,8 @@ You can also open this guide in-game. Press **0** on the numpad or click the ico
 ![boulder](./../images/boulder.png)
 
     -   Click the rock repeatedly with the flint to sharpen it (you will get a message when it is sharpened).
-    -   Now go to a tree and right click on it. There should be an option to remove a branch from the tree, if there are any suitable ones available. This will pull a branch from the tree and place it in your hands.
-    -   Right-click on the branch and remove the leaves and sharpen it. Then, open the crafting menu (C) and find the **Flint Axe**. Craft it and you're ready!
+    -   Now go to a tree and right-click on it. There should be an option to remove a branch from the tree, if any suitable branches remain (trees and boulders have finite stock until replenished). This will pull a branch from the tree and place it in your hands.
+    -   Right-click on the branch to remove the leaves and sharpen it. Then, open the crafting menu (**G**) and find the **Flint Axe**. Craft it and you're ready!
 
 ![flint axe crafting menu](./../images/flint_axe.png)
 
@@ -119,7 +119,7 @@ Southern climates could be merciless in their own way, so be careful that you do
 Fur clothing can keep you warm in the winter, but it will not save you if you are caught in a blizzard. You can make fur clothing by skinning large furry animals like **bears** and **wolves**.
 
 -   Hunt down one or more of the following: **bear, wolf, bison, monkey, fox, sheep**.
--   Bucher the animal by using the **knife** on it.
+-   Butcher the animal by using the **knife** on it.
 -   Collect enough pelts and craft **fur coat, boots and gloves** (you might need to hunt several animals for the whole set).
 
     -   <img src="https://raw.githubusercontent.com/Civ13/Civ14/refs/heads/master/Resources/Textures/Objects/Materials/materials.rsi/sheet-brownbearpelt.png" style="width:64px;height:64px;image-rendering: pixelated;"><img src="https://raw.githubusercontent.com/Civ13/Civ14/refs/heads/master/Resources/Textures/Objects/Materials/materials.rsi/sheet-wolfpelt.png" style="width:64px;height:64px;image-rendering: pixelated;">
@@ -185,7 +185,7 @@ In the Stone age, most of the medicine you will find is restricted to bandages a
 ![leather bandage](https://raw.githubusercontent.com/Civ13/Civ14/refs/heads/master/Resources/Textures/Civ14/Objects/surgery.rsi/leatherbandage.png)![cloth bandage](https://raw.githubusercontent.com/Civ13/Civ14/refs/heads/master/Resources/Textures/Civ14/Objects/surgery.rsi/bint.png) You can craft bandages from **cloth** or **leather**. They will help you stop bleeding.
 
 ```admonish tip
-You should carry bandages with you at all times. Theres nothing worse than bleeding to death when trying to return to your house after a successfull hunt.
+You should carry bandages with you at all times. There's nothing worse than bleeding to death when trying to return to your house after a successful hunt.
 ```
 
 You can find medicinal herbs growing wild around the map. If you harvest them, you will also get some seeds so you can plant them yourself - see the [guide to farming](guide_to_farming.md).

@@ -30,5 +30,6 @@ Gamemodes
 ----------------------
 -   [Nomads](gamemodes/nomads.md)
 -   [TDM](gamemodes/tdm.md)
--   [Art of the Deal](gamemodes/aotd.md)
+-   [Gulag14](gamemodes/gulag.md)
 -   [Valley](gamemodes/valley.md)
+-   [Art of the Deal](gamemodes/aotd.md)
